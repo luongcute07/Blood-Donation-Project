@@ -96,9 +96,7 @@ export default {
     async fetchAppointments() {
       try {
         const res = await baseRequestAdmin.get("/admin/appointments", {
-
           params: { page: this.page, limit: this.limit, t:new Date().toISOString() },
-
         });
         if (res.data.status) {
           this.appointments = res.data.data;
